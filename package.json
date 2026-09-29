@@ -1,0 +1,26 @@
+{
+  "name": "wreckline",
+  "private": true,
+  "version": "1.0.0",
+  "description": "폭쇄특급 — WRECKLINE: 모듈식 파괴 열차 액션 인크리멘탈 게임",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit",
+    "balance": "tsx scripts/balance.ts",
+    "playtest": "node scripts/playtest.mjs"
+  },
+  "dependencies": {
+    "galmuri": "2.40.3",
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.0",
+    "playwright-core": "1.63.0",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vite": "8.3.1"
+  }
+}
